@@ -50,6 +50,7 @@ By day I develop test procedures, analyze measurement data, and troubleshoot pre
 
 - **[Machine-Learning-Analysis](https://github.com/jlcasti9/Machine-Learning-Analysis)** — modular Python pipeline for dataset import, model training, prediction, and visualization
 - **[Auto-Decline](https://github.com/jlcasti9/Auto-Decline)** — automatically declines calls from unknown numbers
+- **[TradeSim](https://github.com/jlcasti9/TradeSim)** — simple order book implementation with backtesting
 
 *(I'll fill this out with more as I complete/start them)*
 
