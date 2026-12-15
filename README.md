@@ -60,4 +60,6 @@ I used to machine metal parts to tolerances tighter than a human hair.
 
 ---
 
+*A few repos are private due to uni and privacy reasons*
+
 *⭐ From [jlcasti9](https://github.com/jlcasti9)*
